@@ -1,0 +1,44 @@
+<!--meta
+{"url":"/listas-m3u/","type":"guide","title":"Listas M3U para IPTV: qué son y cómo importarlas","description":"Qué contiene un archivo M3U, cómo importar una lista autorizada en tu aplicación y cómo resolver los errores más comunes cuando no carga.","h1":"Listas M3U para IPTV y cómo importarlas","crumb":"Listas M3U","lead":"Una lista M3U es un archivo de texto con direcciones de vídeo. Entender sus cuatro líneas básicas te ahorra la mayoría de los errores al importarla.","cta":["Ver reproductores","/aplicaciones-iptv/"],"cta2":["Configurar Smarters Pro","/aplicaciones-iptv/smarters-pro/"],"image":"m3u","tiles":"bc","card":["Listas M3U","Qué contienen, cómo se importan y qué hacer cuando no cargan."],
+"brief":"<ul><li>El archivo no contiene vídeo, solo enlaces y nombres.</li><li>Puedes importarlo por URL o como archivo.</li><li>Si no carga, revisa por este orden: enlace, caducidad, formato y memoria de la tele.</li></ul>",
+"faq":[["¿Qué hago si la lista no carga?","<p>Abre el enlace en un navegador. Si se descarga un archivo que empieza por <code>#EXTM3U</code>, la lista está bien y el problema es la aplicación. Si sale un error, el enlace está mal copiado o ha caducado.</p>"],
+["¿Qué diferencia hay entre M3U y M3U8?","<p>Es el mismo formato. La versión M3U8 guarda el texto en UTF-8, así que muestra bien las tildes y la eñe. También se llama M3U8 a los archivos que usan muchas webs para emitir en directo.</p>"],
+["¿Es peligroso usar una lista que encuentro en internet?","<p>Puede serlo. No sabes quién la publica, si tiene permiso para emitir esos canales ni qué registra de ti. Usa solo listas de una fuente autorizada o las que te dé tu propio proveedor.</p>"]]}
+-->
+<h2>Qué contiene un archivo</h2>
+<p>El formato de archivo M3U nació para hacer listas de canciones. Un reproductor lee el archivo de arriba abajo y encuentra, por cada canal, una línea con su información y otra con la dirección. Este es un ejemplo inventado:</p>
+<pre><code>#EXTM3U
+#EXTINF:-1 tvg-id="ejemplo1" tvg-logo="logo.png" group-title="Noticias",Canal de ejemplo
+https://servidor.example/canal1.m3u8
+#EXTINF:-1 group-title="Infantil",Otro canal
+https://servidor.example/canal2.m3u8</code></pre>
+<table><thead><tr><th>Parte</th><th>Para qué sirve</th></tr></thead><tbody>
+<tr><th><code>#EXTM3U</code></th><td>Va en la primera línea e identifica el archivo.</td></tr>
+<tr><th><code>#EXTINF:-1</code></th><td>Abre la ficha de un canal. El -1 indica que es directo.</td></tr>
+<tr><th><code>tvg-id</code> y <code>tvg-logo</code></th><td>Datos opcionales para enlazar la guía y mostrar el logotipo.</td></tr>
+<tr><th><code>group-title</code></th><td>La categoría en la que aparece el canal.</td></tr>
+<tr><th>Texto tras la coma</th><td>El nombre que verás en pantalla.</td></tr>
+<tr><th>Línea siguiente</th><td>La dirección del vídeo.</td></tr></tbody></table>
+<p>De aquí sale una conclusión importante: la m3u lista no «tiene» canales, solo señala dónde están. Si el servidor deja de emitir o te retira el acceso, el archivo sigue igual pero la pantalla se queda en negro.</p>
+<h2>Importar una lista autorizada</h2>
+<p>Una lista está autorizada cuando quien la publica tiene permiso para emitir esos contenidos: una cadena que ofrece su señal, tu operador o el servicio que has contratado. Con la m3u IPTV en la mano, hay dos caminos.</p>
+<h3>Por dirección web (URL)</h3>
+<ol class="steps"><li><div><h3>Copia la dirección completa</h3><p>Suele ser larga y terminar en <code>m3u</code> o <code>m3u_plus</code>. No añadas espacios.</p></div></li>
+<li><div><h3>Abre «Añadir lista» en la aplicación</h3><p>En algunas teles se hace desde el móvil, en la web de la app, con la dirección MAC del televisor.</p></div></li>
+<li><div><h3>Ponle un nombre y guarda</h3><p>La primera carga puede tardar varios minutos si hay muchos canales.</p></div></li></ol>
+<p>La ventaja de la URL es que los cambios del proveedor llegan solos cada vez que la app se actualiza.</p>
+<h3>Como archivo</h3>
+<p>Descarga el archivo en el móvil, en un ordenador o en una memoria USB y ábrelo con el reproductor. En VLC basta con arrastrarlo a la ventana. Es la mejor forma de comprobar una lista M3U en un minuto, aunque tendrás que repetir el proceso cuando cambie.</p>
+<h3>¿Y si me dan usuario y contraseña?</h3>
+<p>Entonces no necesitas la lista. Muchos servicios usan un acceso con servidor, usuario y contraseña, que carga más rápido y separa directo, películas y series. Lo explicamos en la <a href="/aplicaciones-iptv/smarters-pro/">guía de IPTV Smarters Pro</a>.</p>
+<h2>Resolver errores</h2>
+<table><thead><tr><th>Qué ves</th><th>Causa probable</th><th>Qué hacer</th></tr></thead><tbody>
+<tr><th>«Lista no válida»</th><td>Falta la primera línea o el enlace lleva a una página web</td><td>Ábrelo en el navegador y comprueba que empieza por <code>#EXTM3U</code></td></tr>
+<tr><th>Se carga a medias</th><td>La lista es demasiado grande para la memoria de la tele</td><td>Pide una versión reducida o usa un decodificador</td></tr>
+<tr><th>Salen los nombres, pero no hay imagen</th><td>El acceso ha caducado o el servidor no responde</td><td>Prueba otro canal y consulta con tu proveedor</td></tr>
+<tr><th>Desaparece al apagar</th><td>La app la guarda solo en la tele</td><td>Marca la opción de guardar en línea si existe</td></tr>
+<tr><th>Tildes raras</th><td>El archivo no está en UTF-8</td><td>Ábrelo en un editor y guárdalo como UTF-8</td></tr></tbody></table>
+<h3>Cuida tu enlace</h3>
+<p>La dirección de tu lista suele llevar dentro tu usuario y tu contraseña. No la publiques en foros ni la pegues en webs que prometen «comprobar listas». Si alguien la usa, puede bloquear tu única pantalla.</p>
+<h3>Elegir reproductor</h3>
+<p>Casi todos aceptan IPTV listas M3U, pero no todos las gestionan igual de bien en una tele. Mira qué opción va mejor en tu aparato en la <a href="/aplicaciones-iptv/">comparativa de reproductores</a>.</p>

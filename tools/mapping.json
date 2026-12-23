@@ -1,0 +1,235 @@
+{
+ "/": {
+  "faq": "¿Qué necesito para empezar?",
+  "h1": "IPTV en España para ver televisión por internet",
+  "h2": [
+   "Qué incluye el servicio",
+   "Dispositivos compatibles",
+   "Cómo empezar"
+  ],
+  "cta": "Ver planes → https://mejoriptv.live/comprar-iptv/",
+  "links": [
+   "/comprar-iptv/",
+   "/prueba-iptv/",
+   "/mejor-iptv-espana/",
+   "/iptv-premium/"
+  ]
+ },
+ "/comprar-iptv/": {
+  "faq": "¿Qué ocurre al terminar el plan?",
+  "h1": "Comprar IPTV en España y elegir suscripción",
+  "h2": [
+   "Planes y precios en euros",
+   "Cómo contratar",
+   "Activación y renovación"
+  ],
+  "cta": "Elegir plan → acción local",
+  "links": [
+   "/prueba-iptv/",
+   "/iptv-premium/",
+   "/que-es-iptv/"
+  ]
+ },
+ "/prueba-iptv/": {
+  "faq": "¿Se renueva automáticamente la prueba?",
+  "h1": "Cómo solicitar una prueba IPTV",
+  "h2": [
+   "Disponibilidad y coste",
+   "Duración y límites",
+   "Qué comprobar antes de contratar"
+  ],
+  "cta": "Solicitar prueba → acción local",
+  "links": [
+   "/comprar-iptv/",
+   "/aplicaciones-iptv/"
+  ]
+ },
+ "/mejor-iptv-espana/": {
+  "faq": "¿Cómo evaluar la estabilidad?",
+  "h1": "Cómo elegir el mejor IPTV en España",
+  "h2": [
+   "Criterios y método",
+   "Comparativa con fuentes",
+   "Qué comprobar antes de pagar"
+  ],
+  "cta": "Consultar la prueba → https://mejoriptv.live/prueba-iptv/",
+  "links": [
+   "/comprar-iptv/",
+   "/prueba-iptv/",
+   "/iptv-premium/"
+  ]
+ },
+ "/iptv-premium/": {
+  "faq": "¿De qué depende la calidad 4K?",
+  "h1": "IPTV premium en España y sus prestaciones",
+  "h2": [
+   "Diferencias con el plan básico",
+   "Resolución real",
+   "Requisitos de conexión"
+  ],
+  "cta": "Comparar planes → https://mejoriptv.live/comprar-iptv/",
+  "links": [
+   "/comprar-iptv/",
+   "/prueba-iptv/"
+  ]
+ },
+ "/iptv-futbol/": {
+  "faq": "¿Cómo comprobar si está incluido un partido?",
+  "h1": "Cómo ver fútbol por IPTV en España",
+  "h2": [
+   "Competiciones disponibles",
+   "Cobertura territorial",
+   "Requisitos para directos"
+  ],
+  "cta": "Ver dispositivos compatibles → https://mejoriptv.live/iptv-smart-tv/",
+  "links": [
+   "/mejor-iptv-espana/",
+   "/aplicaciones-iptv/",
+   "/iptv-smart-tv/"
+  ]
+ },
+ "/que-es-iptv/": {
+  "faq": "¿Una aplicación incluye canales?",
+  "h1": "Qué es IPTV y cómo funciona",
+  "h2": [
+   "Cómo se transmite la señal",
+   "Servicio y reproductor",
+   "Equipo necesario"
+  ],
+  "cta": "Comparar aplicaciones → https://mejoriptv.live/aplicaciones-iptv/",
+  "links": [
+   "/",
+   "/aplicaciones-iptv/",
+   "/listas-m3u/"
+  ]
+ },
+ "/aplicaciones-iptv/": {
+  "faq": "¿Qué aplicación funciona en mi televisor?",
+  "h1": "Cómo elegir la mejor app IPTV para tu dispositivo",
+  "h2": [
+   "Compatibilidad",
+   "Funciones y costes",
+   "Guías por aplicación"
+  ],
+  "cta": "Consultar la guía de Smart TV → https://mejoriptv.live/iptv-smart-tv/",
+  "links": [
+   "/aplicaciones-iptv/smarters-pro/",
+   "/aplicaciones-iptv/smartone/",
+   "/iptv-smart-tv/"
+  ]
+ },
+ "/listas-m3u/": {
+  "faq": "¿Qué hago si la lista no carga?",
+  "h1": "Listas M3U para IPTV y cómo importarlas",
+  "h2": [
+   "Qué contiene un archivo",
+   "Importar una lista autorizada",
+   "Resolver errores"
+  ],
+  "cta": "Ver reproductores → https://mejoriptv.live/aplicaciones-iptv/",
+  "links": [
+   "/aplicaciones-iptv/",
+   "/aplicaciones-iptv/smarters-pro/"
+  ]
+ },
+ "/aplicaciones-iptv/smarters-pro/": {
+  "faq": "¿Cómo distingo la app de la suscripción?",
+  "h1": "Cómo configurar IPTV Smarters Pro",
+  "h2": [
+   "Identificar la versión",
+   "Añadir una cuenta autorizada",
+   "Resolver fallos de acceso"
+  ],
+  "cta": "Comparar reproductores → https://mejoriptv.live/aplicaciones-iptv/",
+  "links": [
+   "/aplicaciones-iptv/",
+   "/listas-m3u/"
+  ]
+ },
+ "/aplicaciones-iptv/smartone/": {
+  "faq": "¿La activación incluye el servicio?",
+  "h1": "Cómo configurar SmartOne IPTV",
+  "h2": [
+   "Comprobar compatibilidad",
+   "Activar la aplicación",
+   "Cargar contenido autorizado"
+  ],
+  "cta": "Ver guía de Smart TV → https://mejoriptv.live/iptv-smart-tv/",
+  "links": [
+   "/aplicaciones-iptv/",
+   "/listas-m3u/",
+   "/iptv-smart-tv/"
+  ]
+ },
+ "/iptv-smart-tv/": {
+  "faq": "¿Qué hago si la app no aparece en la tienda?",
+  "h1": "Cómo usar IPTV en Smart TV Samsung y LG",
+  "h2": [
+   "Identificar modelo y sistema",
+   "Configuración en Samsung",
+   "Configuración en LG"
+  ],
+  "cta": "Comparar aplicaciones → https://mejoriptv.live/aplicaciones-iptv/",
+  "links": [
+   "/aplicaciones-iptv/",
+   "/aplicaciones-iptv/smarters-pro/",
+   "/aplicaciones-iptv/smartone/"
+  ]
+ },
+ "/iptv-fire-stick/": {
+  "faq": "¿Cómo solucionar problemas de reproducción?",
+  "h1": "Cómo configurar IPTV en Fire TV Stick",
+  "h2": [
+   "Comprobar modelo",
+   "Elegir una app disponible",
+   "Configurar y probar reproducción"
+  ],
+  "cta": "Ver aplicaciones → https://mejoriptv.live/aplicaciones-iptv/",
+  "links": [
+   "/aplicaciones-iptv/",
+   "/aplicaciones-iptv/smarters-pro/"
+  ]
+ },
+ "/listas-iptv-espana/": {
+  "faq": "¿Cómo verificar el origen de una lista?",
+  "h1": "Listas IPTV en España de fuentes autorizadas",
+  "h2": [
+   "Origen y permisos",
+   "Directorio por cobertura",
+   "Fecha de comprobación"
+  ],
+  "cta": "Aprender a importar M3U → https://mejoriptv.live/listas-m3u/",
+  "links": [
+   "/listas-m3u/",
+   "/iptv-gratis/"
+  ]
+ },
+ "/iptv-gratis/": {
+  "faq": "¿Hace falta registrarse?",
+  "h1": "IPTV gratis en España y opciones sin suscripción",
+  "h2": [
+   "Servicios gratuitos autorizados",
+   "Límites de acceso",
+   "Diferencias con una prueba"
+  ],
+  "cta": "Consultar fuentes de España → https://mejoriptv.live/listas-iptv-espana/",
+  "links": [
+   "/listas-iptv-espana/",
+   "/que-es-iptv/"
+  ]
+ },
+ "/aplicaciones-iptv/smart-iptv/": {
+  "faq": "¿La licencia de la app incluye canales?",
+  "h1": "Cómo activar y configurar la aplicación Smart IPTV",
+  "h2": [
+   "Identificar la aplicación",
+   "Activación",
+   "Qué hacer al caducar la prueba de la app"
+  ],
+  "cta": "Consultar compatibilidad del televisor → https://mejoriptv.live/iptv-smart-tv/",
+  "links": [
+   "/aplicaciones-iptv/",
+   "/iptv-smart-tv/"
+  ]
+ }
+}

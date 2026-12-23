@@ -1,0 +1,13 @@
+tools/
+content/
+static/
+site-config.json
+keywords.csv
+assets/site.css
+assets/site.js
+assets/icons/
+images-licencias/
+CLAUDE.md
+AGENTS.md
+README.md
+.generated
