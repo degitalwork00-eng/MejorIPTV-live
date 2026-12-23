@@ -20,5 +20,5 @@ Site statique généré en Python. Domaine : https://mejoriptv.live (apex). Skil
 ## Images
 21 images originales Canva Pro, IPTV-MEJ-0001 à 0021 : `images-licencias/imagenes.csv`. Ne pas réutiliser sur un autre site.
 
-## À faire quand le domaine est connecté
-Ajouter dans `vercel.json` la redirection 301 de l'URL *.vercel.app vers l'apex.
+## Domaine
+Connecté à Vercel le 23 déc. 2026 (DNS chez Namecheap : A `@` 216.198.79.1, CNAME `www` propre au projet). Dans `vercel.json` : redirections 301 de `www` et de `mejoriptv-live.vercel.app` vers l'apex. Dans Vercel, ne jamais activer « Redirect apex to www » (boucle).

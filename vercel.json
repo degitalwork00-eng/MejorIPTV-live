@@ -3,10 +3,51 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
-    {"source": "/(.*)", "has": [{"type": "host", "value": "www.mejoriptv.live"}], "destination": "https://mejoriptv.live/$1", "statusCode": 301}
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.mejoriptv.live"
+        }
+      ],
+      "destination": "https://mejoriptv.live/$1",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mejoriptv-live.vercel.app"
+        }
+      ],
+      "destination": "https://mejoriptv.live/$1",
+      "statusCode": 301
+    }
   ],
   "headers": [
-    {"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]},
-    {"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}]}
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }
